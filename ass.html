@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Page title</title>
+</head>
+<body>
+    <form action="#" method="post"target="_blank">
+        
+        <fieldset>
+         <legend>Personal Information</legend>
+        <label for="fname">First Name:</label><br>
+      <input type="text" id="fname" name="first-name" placeholder="ENTER YOUR FIRST NAME" required><br><br>
+      
+     <label for="lname">LAST Name:</label><br>
+      <input type="text" id="lname" name="last-name" placeholder="ENTER YOUR LAST NAME" required><br><br>
+      
+      <label for="email">EMAIL ADDRESS:</label><br>
+      <input type="email" id="email" name="email-address" placeholder="ENTER YOUR EMAIL ADDRESS"><br><br>
+      
+      <label for="tpn">Phone Number:</label><br>
+      <input type="tel" id="tpn" name="phone number" placeholder="+234"><br><br>
+      
+      <label for="psw">Password:</label><br>
+      <input type="password" id="psw" name="password" placeholder="at least 6 character" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[&%#@+]).{8,}" title="must contain a letter (uppercase and lowercase), a numbers, a symbol an at least 8 character or more" ><br><br>
+      
+      <label for="dob">Date of Birth:</label><br>
+      <input type="date" id="dob" name="date of birth"><br><br>
+      
+      <label for="age">Age:</label><br>
+      <input type="number" id="age" name="age" min="18"max="50"><br><br>
+      
+      <label for="gender">Gender:</label><br>
+      
+      <label for="male">Male</label>
+      <input type="radio" id="male" name="gender" value="male" checked>
+      
+     <label for="female">Female</label>
+      <input type="radio" id="female" name="gender" value="female">
+      
+      </fieldset><br><br>
+      
+      <fieldset>
+          <legend>Fun Questions</legend>
+      <label for="continents">Which Continent Is Your Hometown Located in?</label>
+    
+    <select id="continent" name="continent">
+        
+        <option value="none">None</option>
+        <option value="africa">Africa</option>
+       <option value="antarctica">Antarctica</option>
+        <option value="asia">Asia</option>
+        <option value="australia">Autralia</option>
+        <option value="europe">Europe</option>
+        
+       <option value="north America">North America</option>
+       <option value="south America">South America</option>
+       
+            </select><br><br>
+            
+            <label for="weather">What is Your Favorite Weather?</label><br>
+    
+      <input type="checkbox" id="sunny" name="weather" value="sunny" checked>
+      <label for="sunny">Sunny</label>
+      
+      <input type="checkbox" id="rainy" name="weather" value="rainy">
+      <label for="rainy">Rainy</label>
+      
+      <input type="checkbox" id="cloudy" name="weather" value="cloudy">
+   <label for="cloudy">Cloudy</label><br><br>
+   
+   <label for="color">What's Your Favourite color?</label><br>
+      <input type="color" id="color" name="fav color"><br><br>
+      
+      <label for="comment">What do you Enjoy Doing During The Days?</label>
+      <textarea id="comment"name="comment" placeholder="leave your comment here..." cols="30" rows="5"></textarea>
+      </fieldset><br><br>
+      
+    <button type="submit"><b>submit</b></button><br><br>
+    </form>
+    
+</body>
+</html>
